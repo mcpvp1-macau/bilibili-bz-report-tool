@@ -1,0 +1,17 @@
+{
+  "name": "bilibili-bz-report-tool",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Static browser tool for generating Bilibili weekly content reports and follower daily CSV files.",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "test": "node scripts/verify-mapping.js"
+  },
+  "keywords": [
+    "bilibili",
+    "csv",
+    "reporting",
+    "weekly-report"
+  ],
+  "license": "MIT"
+}
